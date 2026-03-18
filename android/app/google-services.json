@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "388497478361",
+    "project_id": "fir-auth-demo-679c5",
+    "storage_bucket": "fir-auth-demo-679c5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:388497478361:android:552b4b7c33e759fec7e4c8",
+        "android_client_info": {
+          "package_name": "com.example.firebase_signin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBUXtVoKhLQiHWlDvucPvi9P3_M-jcLqTY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
